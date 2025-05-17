@@ -9,7 +9,7 @@
 <body>
 
   <header>
-    <h1>Welcome to Second Innings</h1>
+    <h1>Welcome to Contact Us</h1>
     <p>Your one-stop shop for jerseys, shoes, and gear across all sports!</p>
   </header>
 
@@ -24,29 +24,25 @@
   </nav>
 
   <main>
-    <section>
-      <h2>Contact Us</h2>
-      <form action="#" method="post">
-        <label for="name">Name:</label><br />
-        <input type="text" id="name" name="name" required /><br /><br />
 
-        <label for="email">Email:</label><br />
-        <input type="email" id="email" name="email" required /><br /><br />
 
-        <label for="address">Address:</label><br />
-        <input type="text" id="address" name="address" /><br /><br />
+    
 
-        <label for="phone">Phone Number:</label><br />
-        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required /><br /><br />
+  <div class="contact-form">
+    <h1>Contact Us</h1>
+    <label for="name">Full Name:</label>
+<input type="text" id="name" name="name" required />
 
-        <button type="submit">Submit</button>
-      </form>
-    </section>
-  </main>
+<label for="email">Email Address:</label>
+<input type="email" id="email" name="email" required />
 
-  <footer>
-    <p>&copy; 2025 Second Innings – All Sports | Play On. Pass It On.</p>
-  </footer>
+<label for="phone">Phone Number:</label>
+<input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required />
+
+<label for="message">Message:</label>
+
+<button type="submit">Submit</button>
+
 
 </body>
 </html>
